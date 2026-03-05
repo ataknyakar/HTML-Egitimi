@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="kayitform.asp" method="get">
+        <label for="isim">AD:</label>
+        <input type="text" name="isim" id="isim" 
+        placeholder="Atakan" required>
+    
+        <br><br>
+
+        <label for="soyad">SOYAD:</label>
+        <input type="text" name="soyad" id="soyad"
+        placeholder="YAKAR">
+
+        <br><br>
+        
+        <label for="sifre">ŞİFRE:</label>
+        <input type="password" name="sifre" id="sifre"
+        placeholder="******" maxlength="15">
+
+        <br><br>
+
+        <label for="eposta">E-POSTA:</label>
+        <input type="email" name="eposta" id="eposta"
+        placeholder="ex@gmail.com">
+
+        <br><br>
+
+        <label for="telefon">TELEFON NO:</label>
+        <input type="tel" name="telefon" id="telefon"
+        placeholder="(555)-555-555">
+
+        <br><br>
+
+        <label for="tarih">DOĞUM GÜNÜ:</label>
+        <input type="date" name="tarih" id="tarih">
+
+        <br><br>
+        
+        <label for="kardes">KARDEŞ SAYISI:</label>
+        <input type="number" name="kardes" id="kardes" 
+        min="0" max="20">
+
+        <br><br>
+
+        <label for="cinsiyet">CİNSİYET:</label>
+        <label for="kadın">Kadın</label>
+        <input type="radio" name="cinsiyet" id="kadın" value="kadın">
+        <label for="erkek">Erkek</label>
+        <input type="radio" name="cinsiyet" id="erkek" value="erkek">
+
+        <br><br>
+
+        <select name="" id="">
+            <option value="ssk">SSK</option>
+            <option value="bagkur">BAĞKUR</option>
+            <option value="emekli">EMEKLİ SANDIĞI</option>
+        </select>
+
+        <br><br>
+        
+        <label for="">AKTİF OLARAK ÇALIŞIYOR</label>
+        <input type="checkbox">
+
+        <br><br>
+
+        <textarea name="tanit" id="" cols="20" rows="5">LÜTFEN KENDİNİZİ TANITIN:</textarea>
+
+        <br><br>
+        <input type="file" accept=".pdf">
+        
+        <br><br>
+
+        <input type="reset">
+        <input type="submit">
+    </form>
+    
+</body>
+</html>
